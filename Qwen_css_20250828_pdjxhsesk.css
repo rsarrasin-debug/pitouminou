@@ -1,0 +1,127 @@
+/* style.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #8B0000; /* Rouge foncé */
+  color: white;
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+/* En-tête avec logo */
+header {
+  padding: 20px 0;
+  margin-bottom: 20px;
+}
+
+.logo {
+  font-size: 2.8rem;
+  font-weight: bold;
+  color: #B22222;
+  letter-spacing: -1px;
+  line-height: 1.2;
+  font-family: 'Georgia', serif;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin: 0;
+}
+
+.logo span {
+  color: #222;
+  font-size: 1.3rem;
+  font-weight: normal;
+  font-family: 'Arial', sans-serif;
+  display: block;
+  margin-top: 8px;
+}
+
+/* Menu de navigation */
+nav {
+  background-color: #A52A2A;
+  padding: 10px 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+nav a:hover {
+  background: #B22222;
+}
+
+/* Contenu principal */
+main {
+  flex: 1;
+  padding: 20px;
+}
+
+main h1 {
+  font-size: 2.5em;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+main p {
+  font-size: 1.2em;
+  max-width: 700px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+/* Boutons d'images */
+.button-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 40px auto;
+}
+
+.animal-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  transition: transform 0.3s ease;
+}
+
+.animal-button:hover {
+  transform: scale(1.05);
+}
+
+.animal-button img {
+  width: 200px;
+  height: 200px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 3px solid white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+footer {
+  margin-top: auto;
+  padding: 20px;
+  font-size: 0.9em;
+  color: #ddd;
+}
